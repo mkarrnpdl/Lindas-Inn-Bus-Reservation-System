@@ -6,21 +6,21 @@ import router from "./src/routes/routes.js";
 
 dotenv.config();
 const app = express();
+
 app.use(cors({
     origin: "*",
-    methods: ["POST", "GET", "PUT", "PATCH"]
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE"], // DELETE was missing — broke booking/user deletion
 }));
-app.use(express.json());
 
+app.use(express.json());
 app.use("/api", router);
 
 const SERVER_PORT = process.env.SERVER_PORT ?? 3000;
 app.listen(SERVER_PORT, (error) => {
     if (!error) {
-        database;
+        database; // triggers the pool connection log
         console.log(`Listening to PORT: ${SERVER_PORT}`);
         return;
     }
-
     console.log(error);
 });
