@@ -1,5 +1,5 @@
-# BSIT-3D-MERN-CRUD
-Web Systems and Technologies
+# Linda's Inn Bus Reservation System
+MCO Alvarado website
 
 ## Stacks
-`MERN` - MySQL/MariaDB, ExpressJS, ReactJS, NodeJS
+MERN - MySQL/MariaDB, ExpressJS, ReactJS, NodeJS
