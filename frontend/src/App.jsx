@@ -7,7 +7,7 @@ import Receipt from "./pages/user/Receipt";
 import AdminLogin from "./pages/admin/AdminLogin";
 import AdminDashboard from "./pages/admin/AdminDashboard";
 import AccessDenied from "./pages/common/AccessDenied";
-import IntentRoute from "../../IntentRoute";
+import IntentRoute from "./routes/IntentRoute";
 
 const App = () => {
   return (
